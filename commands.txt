@@ -8,5 +8,14 @@ git add <file name>
 git commit -m "message"
 git push origin main
 
+gh repo create mynewrepo --public
+git remote add origin <url>
+git remote -v
+git branch
+git branch -M main
+git push -u origin main (If we use -u then next time onwards we can use git push only)
+
+ls -a
+
 ##Author
 Suhitha
